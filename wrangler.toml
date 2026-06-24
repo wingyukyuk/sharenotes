@@ -1,0 +1,7 @@
+name = "sharenotes"
+main = "worker.js"
+compatibility_date = "2025-09-12"
+
+[[kv_namespaces]]
+binding = "NOTES_KV"
+id = "11f096c33f0a44d3b465b12e45632445"
